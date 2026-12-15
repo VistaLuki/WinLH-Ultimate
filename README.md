@@ -1,2 +1,8 @@
-Hi everyone, im introducing a new Windows Longhorn iso, this has NVMe and SATA drivers from Windows 2000
-It's called, Windows Longhorn Ultimate, its based on Windows Longhorn build 5048
+Hello!
+Welcome to WinLH Ultimate!
+This project is based on Windows Longhorn build 5048, and makes no modifications to the OS itself
+This project adds:
+NVME Support
+AHCI Support
+XHCI Support
+and newer ACPI support!
