@@ -1,8 +1,8 @@
 Hello!
 Welcome to WinLH Ultimate!
 This project is based on Windows Longhorn 4005 and makes it easier to install on Modern Hardware
-This project adds:
 
+## Features
 
 1. NVME Support
 
@@ -14,6 +14,8 @@ This project adds:
 
 5. A brand new Windows 10-based installer!
 
+## Tested Hardware
+
 The computers tested for this project are:
 
 1. The HP Probook 6560b
@@ -23,3 +25,16 @@ The computers tested for this project are:
 3. The Dell Latitude E5450
 
 4. A Custom built Intel 12th Generation PC
+
+## Known Issues
+
+Due to the new ACPI, on most hardware, you have to press the power button to advance into the OS, this is a known issue and will get resolved
+
+## Screenshots
+
+<img width="1024" height="768" alt="Installed4005" src="https://github.com/user-attachments/assets/0c87cb94-c1c7-40d2-8ea3-7c54d8901c97" />
+
+<img width="600" height="450" alt="NVMeLong-26" src="https://github.com/user-attachments/assets/3cee0cf1-61e3-4351-8716-f09d4d2d41c7" />
+
+<img width="600" height="450" alt="nvboot2" src="https://github.com/user-attachments/assets/ef13f0d9-a1a8-47c8-82a6-7b42d648930a" />
+
