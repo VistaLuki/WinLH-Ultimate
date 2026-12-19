@@ -1,6 +1,6 @@
 Hello!
 Welcome to WinLH Ultimate!
-This project is based on Windows Longhorn build 4005, and makes no modifications to the OS itself
+This project is based on Windows Longhorn 4005.
 This project adds:
 
 
@@ -12,4 +12,4 @@ This project adds:
 
 4. New ACPI support
 
-Windows Longhorn 4005
+5. A brand new Windows 10-based installer!
