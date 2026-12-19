@@ -1,13 +1,15 @@
 Hello!
 Welcome to WinLH Ultimate!
 This project is based on Windows Longhorn build 4005, and makes no modifications to the OS itself
-This project adds
-NVME Support
+This project adds:
 
-AHCI Support
 
-XHCI Support 
+1. NVME Support
 
-and New ACPI support
+2. AHCI Support
+
+3. XHCI Support 
+
+4. New ACPI support
 
 Windows Longhorn 4005
