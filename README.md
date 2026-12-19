@@ -28,6 +28,8 @@ The computers tested for this project are:
 
 4. A Custom built Intel 12th Generation PC
 
+5. A Custom build Intel 3rd Generation PC
+
 ## Known Issues
 
 Due to the new ACPI, on most hardware, you have to press the power button to advance into the OS, this is a known issue and will get resolved
