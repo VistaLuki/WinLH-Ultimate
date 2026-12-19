@@ -40,3 +40,4 @@ Due to the new ACPI, on most hardware, you have to press the power button to adv
 
 <img width="600" height="450" alt="nvboot2" src="https://github.com/user-attachments/assets/ef13f0d9-a1a8-47c8-82a6-7b42d648930a" />
 
+<meta name="google-site-verification" content="0_ngSBF9jBVryslKMNQE8G7ZuHZIrgX-ioaBUB6IJls" />
