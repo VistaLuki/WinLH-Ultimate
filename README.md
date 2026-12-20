@@ -28,7 +28,7 @@ The computers tested for this project are:
 
 4. A Custom built Intel 12th Generation PC
 
-5. A Custom build Intel 3rd Generation PC
+5. A Custom built Intel 3rd Generation PC
 
 ## Known Issues
 
