@@ -14,7 +14,9 @@ This project is based on Windows Longhorn 4005 and makes it easier to install on
 
 4. New ACPI support
 
-5. A brand new Windows 10-based installer!
+5. eMMC Support
+
+6. A brand new Windows 10-based installer!
 
 ## Tested Hardware
 
