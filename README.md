@@ -37,6 +37,7 @@ The computers tested for this project are:
 ## Known Issues
 
 Due to the new ACPI, on most hardware, you have to press the power button to advance into the OS, this is a known issue and will get resolved
+
 You have 3 days from installation to activate Windows Longhorn, use phone activation (Tested, Works) or use a Windows XP key (Untested)
 
 ## Screenshots
