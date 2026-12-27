@@ -34,6 +34,8 @@ The computers tested for this project are:
 
 6. An Acer Chromebook 311
 
+7. A Lenovo B590 
+
 ## Known Issues
 
 Due to the new ACPI, on most hardware, you have to press the power button to advance into the OS, this is a known issue and will get resolved
