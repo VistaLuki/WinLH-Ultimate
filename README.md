@@ -48,3 +48,6 @@ You have 3 days from installation to activate Windows Longhorn, use phone activa
 
 <img width="600" height="450" alt="nvboot2" src="https://github.com/user-attachments/assets/ef13f0d9-a1a8-47c8-82a6-7b42d648930a" />
 
+## Download
+
+[Download WinLH Ultimate](https://github.com/VistaLuki/WinLH-Ultimate/releases/latest)
