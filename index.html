@@ -464,6 +464,8 @@ const A = {"a/i/camera.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAA
   ['A Custom built Intel 12th Generation PC', 'Desktop', 'tower16'],
   ['A Custom built Intel 3rd Generation PC', 'Desktop', 'tower16'],
   ['An Acer Chromebook 311', 'Chromebook', 'computer16']
+  ['A Lenovo B590 311', 'Laptop', 'computer16']
+  ['An Alienware M11X ', 'Laptop', 'computer16']
  ];
  $('hw').innerHTML = hw.map(([n, t, i]) => `<tr><td class="n"><img src="${A['a/i/'+(i)+'.png']}" alt="">${n}</td><td>${t}</td><td>Tested</td></tr>`).join('');
  $('hwc').textContent = hw.length + ' computers tested';
