@@ -54,4 +54,4 @@ You have 3 days from installation to activate Windows Longhorn, use phone activa
 
 ## Discord
 
-You can talk about WinLH Ultimate on discord in the [WinLH Ultimate Discord Server!]([https://github.com/VistaLuki/WinLH-Ultimate/releases/latest](https://discord.gg/TdaHch7rHc))
+You can talk about WinLH Ultimate on discord in the [WinLH Ultimate Discord Server!](https://discord.gg/TdaHch7rHc)
