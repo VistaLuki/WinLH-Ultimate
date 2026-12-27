@@ -52,4 +52,3 @@ You have 3 days from installation to activate Windows Longhorn, use phone activa
 
 [Download WinLH Ultimate](https://github.com/VistaLuki/WinLH-Ultimate/releases/latest)
 
-<meta name="google-site-verification" content="2Lor1m_7Ikus2o00pEzGzKV_Em8fDOBLec1sFvc5WOI" />
